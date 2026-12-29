@@ -1,0 +1,240 @@
+week,week_starting,date,type,description,amount,basis
+1,2026-12-07,2026-12-07,Website payout,Shopify payout,47062.35,Expected sales and payout dates
+1,2026-12-07,2026-12-07,Wholesale receipt,Silverpeak Gyms INV51902,12340.07,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Tallpine Gyms INV51864,2572.54,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Windmere Fitness Center INV51900,1887.96,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Tallpine Strength Club INV51898,1493.60,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Tallpine Gyms INV51886,1462.72,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Highbarrow Strength Club INV51895,1453.94,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Stonewick Health Market INV51903,1290.00,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Bluehollow Nutrition Store INV51901,1225.69,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Northfold Health Market INV51859,1217.64,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Quarrystone Health Market INV51889,663.08,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Ironbrook Nutrition Store INV51894,487.82,Open invoice
+1,2026-12-07,2026-12-07,Wholesale receipt,Brightwell Nutrition Store INV51868,352.00,Open invoice
+1,2026-12-07,2026-12-07,Loan repayment,"Bank loan: $10,000 off the balance plus interest",-12800.00,Loan agreement
+1,2026-12-07,2026-12-08,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+1,2026-12-07,2026-12-09,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+1,2026-12-07,2026-12-09,Wholesale receipt,Copperline Health Market INV51905,1925.52,Open invoice
+1,2026-12-07,2026-12-09,Wholesale receipt,Millrace Strength Club INV51904,287.94,Open invoice
+1,2026-12-07,2026-12-09,Supplier payment,Corvane Blending PO7081,-79404.16,Bill received
+1,2026-12-07,2026-12-10,TikTok Shop payout,TikTok Shop weekly payout,26908.59,Expected sales and payout dates
+1,2026-12-07,2026-12-10,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+1,2026-12-07,2026-12-10,Wholesale receipt,Stonewick Nutrition Store INV51918,2858.10,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Tallpine Gyms INV51906,2594.24,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Oakhaven Nutrition Store INV51913,2525.58,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Larkfield Fitness Center INV51916,1953.07,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Redmesa Strength Club INV51920,1847.74,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Summerlin Road Health Market INV51912,1637.76,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Larkfield Strength Club INV51909,1408.02,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Ashgrove Fitness Center INV51910,1274.74,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Northfold Nutrition Store INV51908,1055.76,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Bluehollow Strength Club INV51907,998.70,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Bluehollow Nutrition Store INV51917,944.76,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Northfold Health Market INV51919,683.86,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Tallpine Health Market INV51921,650.82,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Brightwell Nutrition Store INV51911,623.76,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Duskwater Nutrition Store INV51915,512.94,Open invoice
+1,2026-12-07,2026-12-10,Wholesale receipt,Silverpeak Nutrition Store INV51914,266.94,Open invoice
+1,2026-12-07,2026-12-10,Packaging and supplies,Packaging and supplies,-21500.00,Regular payment
+1,2026-12-07,2026-12-11,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+1,2026-12-07,2026-12-11,Wholesale receipt,Stonewick Gyms INV51922,7303.41,Open invoice
+1,2026-12-07,2026-12-11,Advertising,Online advertising,-53317.23,Marketing plan
+2,2026-12-14,2026-12-14,Website payout,Shopify payout,47062.35,Expected sales and payout dates
+2,2026-12-14,2026-12-14,Wholesale receipt,Silverpeak Gyms INV51925,10898.13,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Millrace Health Market INV51924,3332.33,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Northfold Strength Club INV51933,2339.53,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Silverpeak Strength Club INV51929,2283.90,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Redmesa Fitness Center INV51927,1727.40,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Stonewick Fitness Center INV51932,1660.67,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Stonewick Fitness Center INV51926,1508.66,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Greyforge Fitness Center INV51928,1175.76,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Ashgrove Nutrition Store INV51931,665.82,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Ashgrove Nutrition Store INV51930,509.81,Open invoice
+2,2026-12-14,2026-12-14,Wholesale receipt,Northfold Nutrition Store INV51923,440.91,Open invoice
+2,2026-12-14,2026-12-15,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+2,2026-12-14,2026-12-15,Software and systems,Software and systems,-14500.00,Regular payment
+2,2026-12-14,2026-12-15,Income tax,Quarterly income tax estimate,-58000.00,Tax calendar
+2,2026-12-14,2026-12-16,Amazon payout,Amazon two-week settlement,148816.54,Expected sales and payout dates
+2,2026-12-14,2026-12-16,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+2,2026-12-14,2026-12-16,Wholesale receipt,Oakhaven Strength Club INV51934,1406.76,Open invoice
+2,2026-12-14,2026-12-16,Wholesale receipt,Highbarrow Fitness Center INV51935,958.77,Open invoice
+2,2026-12-14,2026-12-16,Supplier payment,Corvane Blending PO7082,-29845.74,Bill received
+2,2026-12-14,2026-12-16,Supplier payment,Fenmark Labs PO7085,-40167.69,Bill received
+2,2026-12-14,2026-12-16,Supplier payment,Northlake Ingredients PO7090,-44751.18,Order already placed
+2,2026-12-14,2026-12-17,TikTok Shop payout,TikTok Shop weekly payout,24661.21,Expected sales and payout dates
+2,2026-12-14,2026-12-17,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+2,2026-12-14,2026-12-17,Wholesale receipt,Stonewick Gyms INV51937,6514.69,Open invoice
+2,2026-12-14,2026-12-17,Wholesale receipt,Copperline Fitness Center INV51936,1647.71,Open invoice
+2,2026-12-14,2026-12-17,Wholesale receipt,Bluehollow Health Market INV51938,1199.94,Open invoice
+2,2026-12-14,2026-12-17,Wholesale receipt,Copperline Strength Club INV51939,629.88,Open invoice
+2,2026-12-14,2026-12-18,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+2,2026-12-14,2026-12-18,Wholesale receipt,Tallpine Gyms INV51940,2262.20,Open invoice
+2,2026-12-14,2026-12-18,Wholesale receipt,Ironbrook Strength Club INV51943,1865.70,Open invoice
+2,2026-12-14,2026-12-18,Wholesale receipt,Ironbrook Strength Club INV51944,1313.82,Open invoice
+2,2026-12-14,2026-12-18,Wholesale receipt,Windmere Nutrition Store INV51941,989.70,Open invoice
+2,2026-12-14,2026-12-18,Wholesale receipt,Oakhaven Fitness Center INV51942,960.00,Open invoice
+2,2026-12-14,2026-12-18,Advertising,Online advertising,-53317.23,Marketing plan
+2,2026-12-14,2026-12-18,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+3,2026-12-21,2026-12-21,Website payout,Shopify payout,47062.35,Expected sales and payout dates
+3,2026-12-21,2026-12-21,Wholesale receipt,Stonewick Gyms INV51945,7579.63,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Redmesa Strength Club INV51948,1310.52,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Ironbrook Fitness Center INV51952,1199.46,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Foxglen Nutrition Store INV51949,1088.76,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Greyforge Fitness Center INV51950,776.76,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Greyforge Nutrition Store INV51947,725.88,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Summerlin Road Nutrition Store INV51951,411.38,Open invoice
+3,2026-12-21,2026-12-21,Wholesale receipt,Quarrystone Nutrition Store INV51946,306.00,Open invoice
+3,2026-12-21,2026-12-22,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+3,2026-12-21,2026-12-22,Equipment,"Warehouse packing system, payment 3 of 5",-60000.00,Signed contract
+3,2026-12-21,2026-12-23,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+3,2026-12-21,2026-12-23,Wholesale receipt,Quarrystone Strength Club INV51956,4803.84,Open invoice
+3,2026-12-21,2026-12-23,Wholesale receipt,Millrace Health Market INV51954,1429.88,Open invoice
+3,2026-12-21,2026-12-23,Wholesale receipt,Bluehollow Health Market INV51955,1199.76,Open invoice
+3,2026-12-21,2026-12-23,Wholesale receipt,Windmere Nutrition Store INV51953,1088.37,Open invoice
+3,2026-12-21,2026-12-23,Supplier payment,Pellston Foods PO7086,-41821.62,Bill received
+3,2026-12-21,2026-12-24,TikTok Shop payout,TikTok Shop weekly payout,24661.21,Expected sales and payout dates
+3,2026-12-21,2026-12-24,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+3,2026-12-21,2026-12-24,Wholesale receipt,Highbarrow Health Market INV51958,745.38,Open invoice
+3,2026-12-21,2026-12-24,Wholesale receipt,Duskwater Fitness Center INV51957,500.88,Open invoice
+3,2026-12-21,2026-12-25,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+3,2026-12-21,2026-12-25,"Insurance, utilities and other","Insurance, utilities and other",-24500.00,Regular payment
+3,2026-12-21,2026-12-25,Advertising,Online advertising,-53317.24,Marketing plan
+4,2026-12-28,2026-12-28,Website payout,Shopify payout,47062.35,Expected sales and payout dates
+4,2026-12-28,2026-12-28,Wholesale receipt,Silverpeak Gyms INV51963,11066.65,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Highbarrow Fitness Center INV51968,2508.00,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Silverpeak Health Market INV51965,2318.34,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Silverpeak Strength Club INV51969,1787.23,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Duskwater Strength Club INV51966,1685.46,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Brightwell Fitness Center INV51961,1418.64,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Ironbrook Nutrition Store INV51962,1305.64,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Summerlin Road Nutrition Store INV51960,1292.88,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Tallpine Strength Club INV51959,1197.21,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Summerlin Road Health Market INV51964,1058.63,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Ashgrove Strength Club INV51967,792.68,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Tallpine Nutrition Store INV51971,788.82,Open invoice
+4,2026-12-28,2026-12-28,Wholesale receipt,Tallpine Fitness Center INV51970,746.88,Open invoice
+4,2026-12-28,2026-12-28,Wholesale selling costs,Sales commission and freight,-10159.74,Expected sales
+4,2026-12-28,2026-12-29,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+4,2026-12-28,2026-12-30,Amazon payout,Amazon two-week settlement,141475.60,Expected sales and payout dates
+4,2026-12-28,2026-12-30,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+4,2026-12-28,2026-12-30,Wholesale receipt,Ashgrove Fitness Center INV51972,1550.76,Open invoice
+4,2026-12-28,2026-12-30,Wholesale receipt,Copperline Health Market INV51973,1514.40,Open invoice
+4,2026-12-28,2026-12-30,Wholesale receipt,Highbarrow Nutrition Store INV51974,377.94,Open invoice
+4,2026-12-28,2026-12-30,Supplier payment,Orrick Trading PO7079,-17198.10,Bill received
+4,2026-12-28,2026-12-30,Supplier payment,Corvane Blending PO7084,-60193.20,Bill received
+4,2026-12-28,2026-12-30,Supplier payment,Northlake Ingredients PO7094,-65924.33,Order already placed
+4,2026-12-28,2026-12-31,TikTok Shop payout,TikTok Shop weekly payout,24661.21,Expected sales and payout dates
+4,2026-12-28,2026-12-31,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+4,2026-12-28,2027-01-01,Website payout,Shopify payout,15687.45,Expected sales and payout dates
+4,2026-12-28,2027-01-01,Advertising,Online advertising,-29882.50,Marketing plan
+4,2026-12-28,2027-01-01,Rent,Rent,-38000.00,Regular payment
+4,2026-12-28,2027-01-01,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+5,2027-01-04,2027-01-04,Website payout,Shopify payout,40392.95,Expected sales and payout dates
+5,2027-01-04,2027-01-05,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+5,2027-01-04,2027-01-05,Loan repayment,"Bank loan: $10,000 off the balance plus interest",-12741.67,Loan agreement
+5,2027-01-04,2027-01-06,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+5,2027-01-04,2027-01-06,Supplier payment,Northlake Ingredients PO7097,-37865.02,Order already placed
+5,2027-01-04,2027-01-06,Supplier payment,Corvane Blending PO7087,-50190.84,Order already placed
+5,2027-01-04,2027-01-07,Wholesale receipt,"December invoices, expected",43956.78,"Expected sales, 30-day terms"
+5,2027-01-04,2027-01-07,TikTok Shop payout,TikTok Shop weekly payout,21916.87,Expected sales and payout dates
+5,2027-01-04,2027-01-07,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+5,2027-01-04,2027-01-07,Equipment,"Warehouse packing system, payment 4 of 5",-60000.00,Signed contract
+5,2027-01-04,2027-01-08,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+5,2027-01-04,2027-01-08,Advertising,Online advertising,-29882.50,Marketing plan
+6,2027-01-11,2027-01-11,Website payout,Shopify payout,37058.25,Expected sales and payout dates
+6,2027-01-11,2027-01-11,Packaging and supplies,Packaging and supplies,-21500.00,Regular payment
+6,2027-01-11,2027-01-12,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+6,2027-01-11,2027-01-13,Amazon payout,Amazon two-week settlement,117913.90,Expected sales and payout dates
+6,2027-01-11,2027-01-13,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+6,2027-01-11,2027-01-13,Supplier payment,Northlake Ingredients PO7100,-31926.45,Order already placed
+6,2027-01-11,2027-01-13,Supplier payment,Corvane Blending PO7088,-43425.31,Order already placed
+6,2027-01-11,2027-01-13,Supplier payment,Fenmark Labs PO7089,-52363.19,Order already placed
+6,2027-01-11,2027-01-14,Wholesale receipt,"December invoices, expected",43956.78,"Expected sales, 30-day terms"
+6,2027-01-11,2027-01-14,TikTok Shop payout,TikTok Shop weekly payout,18257.75,Expected sales and payout dates
+6,2027-01-11,2027-01-14,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+6,2027-01-11,2027-01-15,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+6,2027-01-11,2027-01-15,Software and systems,Software and systems,-14500.00,Regular payment
+6,2027-01-11,2027-01-15,Advertising,Online advertising,-29882.50,Marketing plan
+6,2027-01-11,2027-01-15,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+7,2027-01-18,2027-01-18,Website payout,Shopify payout,37058.25,Expected sales and payout dates
+7,2027-01-18,2027-01-19,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+7,2027-01-18,2027-01-20,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+7,2027-01-18,2027-01-20,Sales tax,"Quarterly sales tax, October to December",-96000.84,"Website sales, 8% on the 82% that is taxable"
+7,2027-01-18,2027-01-21,Wholesale receipt,"December invoices, expected",56273.00,"Expected sales, 30-day terms"
+7,2027-01-18,2027-01-21,TikTok Shop payout,TikTok Shop weekly payout,18257.75,Expected sales and payout dates
+7,2027-01-18,2027-01-21,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+7,2027-01-18,2027-01-22,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+7,2027-01-18,2027-01-22,Advertising,"Online advertising, new year campaign",-45000.00,Marketing plan
+8,2027-01-25,2027-01-25,Website payout,Shopify payout,37058.25,Expected sales and payout dates
+8,2027-01-25,2027-01-25,"Insurance, utilities and other","Insurance, utilities and other",-24500.00,Regular payment
+8,2027-01-25,2027-01-26,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+8,2027-01-25,2027-01-27,Amazon payout,Amazon two-week settlement,108489.22,Expected sales and payout dates
+8,2027-01-25,2027-01-27,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+8,2027-01-25,2027-01-27,Supplier payment,Pellston Foods PO7092,-30046.85,Order already placed
+8,2027-01-25,2027-01-28,Wholesale receipt,"December invoices, expected",43956.78,"Expected sales, 30-day terms"
+8,2027-01-25,2027-01-28,TikTok Shop payout,TikTok Shop weekly payout,18257.75,Expected sales and payout dates
+8,2027-01-25,2027-01-28,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+8,2027-01-25,2027-01-28,Wholesale selling costs,Sales commission and freight,-7739.35,Expected sales
+8,2027-01-25,2027-01-29,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+8,2027-01-25,2027-01-29,Advertising,Online advertising,-29882.50,Marketing plan
+8,2027-01-25,2027-01-29,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+9,2027-02-01,2027-02-01,Website payout,Shopify payout,37058.25,Expected sales and payout dates
+9,2027-02-01,2027-02-01,Rent,Rent,-38000.00,Regular payment
+9,2027-02-01,2027-02-02,Website payout,Shopify payout,12352.75,Expected sales and payout dates
+9,2027-02-01,2027-02-03,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+9,2027-02-01,2027-02-03,Supplier payment,Fenmark Labs PO7096,-15017.94,Order already placed
+9,2027-02-01,2027-02-04,Wholesale receipt,"January invoices, expected",54462.12,"Expected sales, 30-day terms"
+9,2027-02-01,2027-02-04,TikTok Shop payout,TikTok Shop weekly payout,18257.75,Expected sales and payout dates
+9,2027-02-01,2027-02-04,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+9,2027-02-01,2027-02-05,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+9,2027-02-01,2027-02-05,Loan repayment,"Bank loan: $10,000 off the balance plus interest",-12683.33,Loan agreement
+9,2027-02-01,2027-02-05,Advertising,Online advertising,-39366.50,Marketing plan
+10,2027-02-08,2027-02-08,Website payout,Shopify payout,39933.36,Expected sales and payout dates
+10,2027-02-08,2027-02-09,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+10,2027-02-08,2027-02-10,Amazon payout,Amazon two-week settlement,110332.95,Expected sales and payout dates
+10,2027-02-08,2027-02-10,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+10,2027-02-08,2027-02-10,Packaging and supplies,Packaging and supplies,-21500.00,Regular payment
+10,2027-02-08,2027-02-10,Supplier payment,Corvane Blending PO7093,-48231.41,Order already placed
+10,2027-02-08,2027-02-11,Wholesale receipt,"January invoices, expected",35830.34,"Expected sales, 30-day terms"
+10,2027-02-08,2027-02-11,TikTok Shop payout,TikTok Shop weekly payout,19756.73,Expected sales and payout dates
+10,2027-02-08,2027-02-11,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+10,2027-02-08,2027-02-12,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+10,2027-02-08,2027-02-12,Advertising,Online advertising,-39366.50,Marketing plan
+10,2027-02-08,2027-02-12,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+11,2027-02-15,2027-02-15,Website payout,Shopify payout,39933.36,Expected sales and payout dates
+11,2027-02-15,2027-02-15,Software and systems,Software and systems,-14500.00,Regular payment
+11,2027-02-15,2027-02-16,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+11,2027-02-15,2027-02-17,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+11,2027-02-15,2027-02-17,Supplier payment,Corvane Blending PO7095,-16072.05,Order already placed
+11,2027-02-15,2027-02-17,Supplier payment,Pellston Foods PO7099,-22194.23,Order already placed
+11,2027-02-15,2027-02-18,TikTok Shop payout,TikTok Shop weekly payout,19756.73,Expected sales and payout dates
+11,2027-02-15,2027-02-18,Wholesale receipt,"January invoices, expected",17198.56,"Expected sales, 30-day terms"
+11,2027-02-15,2027-02-18,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+11,2027-02-15,2027-02-18,Equipment,"Warehouse packing system, payment 5 of 5",-60000.00,Signed contract
+11,2027-02-15,2027-02-19,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+11,2027-02-15,2027-02-19,Advertising,Online advertising,-39366.50,Marketing plan
+12,2027-02-22,2027-02-22,Website payout,Shopify payout,39933.36,Expected sales and payout dates
+12,2027-02-22,2027-02-23,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+12,2027-02-22,2027-02-24,Amazon payout,Amazon two-week settlement,112176.68,Expected sales and payout dates
+12,2027-02-22,2027-02-24,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+12,2027-02-22,2027-02-24,Supplier payment,Corvane Blending PO7098,-42681.44,Order already placed
+12,2027-02-22,2027-02-25,Wholesale receipt,"January invoices, expected",35830.34,"Expected sales, 30-day terms"
+12,2027-02-22,2027-02-25,TikTok Shop payout,TikTok Shop weekly payout,19756.73,Expected sales and payout dates
+12,2027-02-22,2027-02-25,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+12,2027-02-22,2027-02-25,"Insurance, utilities and other","Insurance, utilities and other",-24500.00,Regular payment
+12,2027-02-22,2027-02-26,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+12,2027-02-22,2027-02-26,Wholesale selling costs,Sales commission and freight,-7394.13,Expected sales
+12,2027-02-22,2027-02-26,Advertising,Online advertising,-39366.50,Marketing plan
+12,2027-02-22,2027-02-26,Payroll,Staff pay and payroll taxes,-105000.00,Payroll calendar
+13,2027-03-01,2027-03-01,Website payout,Shopify payout,39933.36,Expected sales and payout dates
+13,2027-03-01,2027-03-01,Rent,Rent,-38000.00,Regular payment
+13,2027-03-01,2027-03-02,Website payout,Shopify payout,13311.12,Expected sales and payout dates
+13,2027-03-01,2027-03-03,Website payout,Shopify payout,12682.49,Expected sales and payout dates
+13,2027-03-01,2027-03-03,Supplier payment,Orrick Trading PO7091,-27652.28,Order already placed
+13,2027-03-01,2027-03-04,Wholesale receipt,"February invoices, expected",34232.10,"Expected sales, 30-day terms"
+13,2027-03-01,2027-03-04,TikTok Shop payout,TikTok Shop weekly payout,19756.73,Expected sales and payout dates
+13,2027-03-01,2027-03-04,Website payout,Shopify payout,12682.49,Expected sales and payout dates
+13,2027-03-01,2027-03-05,Website payout,Shopify payout,12682.49,Expected sales and payout dates
+13,2027-03-01,2027-03-05,Loan repayment,"Bank loan: $10,000 off the balance plus interest",-12625.00,Loan agreement
+13,2027-03-01,2027-03-05,Advertising,Online advertising,-42003.25,Marketing plan

@@ -1,0 +1,6 @@
+# never add keys or private files
+.env
+*.key
+secrets*
+__pycache__/
+sample-data/data/current/

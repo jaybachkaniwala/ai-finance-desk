@@ -1,0 +1,121 @@
+sku,product,group,size,unit_cost,website_price,amazon_price,wholesale_price,tiktok_price,supplier,lead_time_weeks
+PRO-001,Chocolate whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-002,Vanilla whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-003,Strawberry whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-004,Cookies and cream whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-005,Salted caramel whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-006,Banana whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-007,Peanut butter whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-008,Unflavored whey,Protein powder,2 lb,8.40,29.99,25.00,18.00,28.99,Northlake Ingredients,10
+PRO-009,Chocolate whey,Protein powder,5 lb,14.04,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-010,Vanilla whey,Protein powder,5 lb,16.23,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-011,Strawberry whey,Protein powder,5 lb,16.85,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-012,Cookies and cream whey,Protein powder,5 lb,16.40,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-013,Salted caramel whey,Protein powder,5 lb,15.20,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-014,Peanut butter whey,Protein powder,5 lb,16.41,62.99,59.99,31.50,60.99,Northlake Ingredients,10
+PRO-015,Chocolate whey isolate,Protein powder,2 lb,10.02,39.99,37.99,20.00,38.99,Northlake Ingredients,10
+PRO-016,Vanilla whey isolate,Protein powder,2 lb,10.29,39.99,37.99,20.00,38.99,Northlake Ingredients,10
+PRO-017,Strawberry whey isolate,Protein powder,2 lb,8.89,39.99,37.99,20.00,38.99,Northlake Ingredients,10
+PRO-018,Mocha whey isolate,Protein powder,2 lb,10.39,39.99,37.99,20.00,38.99,Northlake Ingredients,10
+PRO-019,Unflavored whey isolate,Protein powder,2 lb,9.01,39.99,37.99,20.00,38.99,Northlake Ingredients,10
+PRO-020,Chocolate casein,Protein powder,2 lb,8.31,36.99,34.99,18.50,35.99,Northlake Ingredients,10
+PRO-021,Vanilla casein,Protein powder,2 lb,8.60,36.99,34.99,18.50,35.99,Northlake Ingredients,10
+PRO-022,Cookies and cream casein,Protein powder,2 lb,8.35,36.99,34.99,18.50,35.99,Northlake Ingredients,10
+PRO-023,Chocolate plant protein,Protein powder,2 lb,8.42,34.99,32.99,17.50,33.99,Northlake Ingredients,10
+PRO-024,Vanilla plant protein,Protein powder,2 lb,8.34,34.99,32.99,17.50,33.99,Northlake Ingredients,10
+PRO-025,Berry plant protein,Protein powder,2 lb,8.95,34.99,32.99,17.50,33.99,Northlake Ingredients,10
+PRO-026,Chai plant protein,Protein powder,2 lb,8.38,34.99,32.99,17.50,33.99,Northlake Ingredients,10
+PRO-027,Unflavored plant protein,Protein powder,2 lb,9.04,34.99,32.99,17.50,33.99,Northlake Ingredients,10
+PRO-028,Chocolate mass gainer,Protein powder,6 lb,14.20,54.99,51.99,27.50,52.99,Northlake Ingredients,10
+PRO-029,Vanilla mass gainer,Protein powder,6 lb,14.65,54.99,51.99,27.50,52.99,Northlake Ingredients,10
+PRO-030,Strawberry mass gainer,Protein powder,6 lb,13.06,54.99,51.99,27.50,52.99,Northlake Ingredients,10
+PRE-001,Fruit punch pre-workout,Pre-workout and energy,30 servings,6.80,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-002,Blue raspberry pre-workout,Pre-workout and energy,30 servings,6.89,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-003,Watermelon pre-workout,Pre-workout and energy,30 servings,7.12,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-004,Green apple pre-workout,Pre-workout and energy,30 servings,6.83,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-005,Grape pre-workout,Pre-workout and energy,30 servings,6.08,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-006,Peach mango pre-workout,Pre-workout and energy,30 servings,6.17,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-007,Fruit punch stimulant-free pre-workout,Pre-workout and energy,30 servings,6.91,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-008,Lemonade stimulant-free pre-workout,Pre-workout and energy,30 servings,7.16,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-009,Watermelon stimulant-free pre-workout,Pre-workout and energy,30 servings,5.92,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-010,Orange stimulant-free pre-workout,Pre-workout and energy,30 servings,5.94,34.99,32.99,17.50,33.99,Corvane Blending,8
+PRE-011,Cherry lime energy drink mix,Pre-workout and energy,40 servings,5.35,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-012,Citrus energy drink mix,Pre-workout and energy,40 servings,4.75,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-013,Blue raspberry energy drink mix,Pre-workout and energy,40 servings,5.50,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-014,Tropical energy drink mix,Pre-workout and energy,40 servings,5.54,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-015,Black cherry energy drink mix,Pre-workout and energy,40 servings,5.46,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-016,Iced tea energy drink mix,Pre-workout and energy,40 servings,5.30,27.99,26.99,13.99,26.99,Corvane Blending,8
+PRE-017,Orange energy chews,Pre-workout and energy,30 pieces,3.31,18.99,17.99,9.49,17.99,Corvane Blending,8
+PRE-018,Berry energy chews,Pre-workout and energy,30 pieces,3.66,18.99,17.99,9.49,17.99,Corvane Blending,8
+PRE-019,Lemon energy chews,Pre-workout and energy,30 pieces,3.87,18.99,17.99,9.49,17.99,Corvane Blending,8
+PRE-020,Watermelon energy chews,Pre-workout and energy,30 pieces,3.52,18.99,17.99,9.49,17.99,Corvane Blending,8
+PRE-021,Caffeine tablets,Pre-workout and energy,100 tablets,2.37,12.99,11.99,6.50,12.99,Corvane Blending,8
+PRE-022,Beetroot powder,Pre-workout and energy,30 servings,5.04,24.99,23.99,12.49,23.99,Corvane Blending,8
+VIT-001,Men’s multivitamin,Vitamins and general health,90 tablets,3.41,22.99,21.99,11.49,21.99,Fenmark Labs,6
+VIT-002,Women’s multivitamin,Vitamins and general health,90 tablets,3.87,22.99,21.99,11.49,21.99,Fenmark Labs,6
+VIT-003,Multivitamin gummies,Vitamins and general health,60 gummies,2.94,19.99,18.99,9.99,18.99,Fenmark Labs,6
+VIT-004,Vitamin D3,Vitamins and general health,120 softgels,2.34,14.99,13.99,7.50,14.99,Fenmark Labs,6
+VIT-005,Vitamin C,Vitamins and general health,120 tablets,1.97,12.99,11.99,6.50,12.99,Fenmark Labs,6
+VIT-006,Vitamin B complex,Vitamins and general health,90 capsules,2.20,14.99,13.99,7.50,14.99,Fenmark Labs,6
+VIT-007,Vitamin K2 and D3,Vitamins and general health,60 capsules,3.10,19.99,18.99,9.99,18.99,Fenmark Labs,6
+VIT-008,Zinc,Vitamins and general health,100 tablets,1.81,10.99,9.99,5.50,10.99,Fenmark Labs,6
+VIT-009,Magnesium glycinate,Vitamins and general health,120 capsules,3.60,21.99,20.99,10.99,20.99,Fenmark Labs,6
+VIT-010,Magnesium citrate,Vitamins and general health,120 capsules,2.79,17.99,16.99,8.99,16.99,Fenmark Labs,6
+VIT-011,Iron,Vitamins and general health,90 capsules,1.98,11.99,10.99,6.00,11.99,Fenmark Labs,6
+VIT-012,Calcium,Vitamins and general health,120 tablets,2.21,12.99,11.99,6.50,12.99,Fenmark Labs,6
+VIT-013,Omega-3 fish oil,Vitamins and general health,120 softgels,4.08,24.99,23.99,12.49,23.99,Fenmark Labs,6
+VIT-014,Algae omega-3,Vitamins and general health,60 softgels,4.75,29.99,27.99,14.99,28.99,Fenmark Labs,6
+VIT-015,Probiotic,Vitamins and general health,30 capsules,4.09,27.99,26.99,13.99,26.99,Fenmark Labs,6
+VIT-016,Digestive enzymes,Vitamins and general health,60 capsules,3.80,22.99,21.99,11.49,21.99,Fenmark Labs,6
+VIT-017,Fiber powder,Vitamins and general health,60 servings,3.42,19.99,18.99,9.99,18.99,Fenmark Labs,6
+VIT-018,Greens powder,Vitamins and general health,30 servings,5.92,34.99,32.99,17.50,33.99,Fenmark Labs,6
+VIT-019,Reds powder,Vitamins and general health,30 servings,5.24,32.99,30.99,16.50,31.99,Fenmark Labs,6
+VIT-020,Collagen peptides,Vitamins and general health,40 servings,5.15,29.99,27.99,14.99,28.99,Fenmark Labs,6
+VIT-021,Marine collagen,Vitamins and general health,30 servings,5.87,34.99,32.99,17.50,33.99,Fenmark Labs,6
+VIT-022,Turmeric,Vitamins and general health,90 capsules,3.38,18.99,17.99,9.49,17.99,Fenmark Labs,6
+VIT-023,Ashwagandha,Vitamins and general health,60 capsules,3.03,19.99,18.99,9.99,18.99,Fenmark Labs,6
+VIT-024,Melatonin,Vitamins and general health,60 tablets,1.73,9.99,8.99,5.00,9.99,Fenmark Labs,6
+VIT-025,Joint support,Vitamins and general health,90 capsules,3.97,26.99,25.99,13.49,25.99,Fenmark Labs,6
+VIT-026,"Hair, skin and nails",Vitamins and general health,60 capsules,3.69,21.99,20.99,10.99,20.99,Fenmark Labs,6
+VIT-027,Electrolyte powder,Vitamins and general health,30 servings,4.28,24.99,23.99,12.49,23.99,Fenmark Labs,6
+VIT-028,Apple cider vinegar gummies,Vitamins and general health,60 gummies,2.68,17.99,16.99,8.99,16.99,Fenmark Labs,6
+AMI-001,Lemon BCAA,BCAAs and other amino acids,30 servings,6.50,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-002,Fruit punch BCAA,BCAAs and other amino acids,30 servings,5.62,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-003,Watermelon BCAA,BCAAs and other amino acids,30 servings,5.92,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-004,Blue raspberry BCAA,BCAAs and other amino acids,30 servings,5.64,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-005,Mango BCAA,BCAAs and other amino acids,30 servings,5.81,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-006,Unflavored BCAA,BCAAs and other amino acids,30 servings,5.17,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-007,Lemon lime EAA,BCAAs and other amino acids,30 servings,7.24,32.99,30.99,16.50,31.99,Corvane Blending,8
+AMI-008,Berry EAA,BCAAs and other amino acids,30 servings,7.16,32.99,30.99,16.50,31.99,Corvane Blending,8
+AMI-009,Peach EAA,BCAAs and other amino acids,30 servings,6.68,32.99,30.99,16.50,31.99,Corvane Blending,8
+AMI-010,Tropical EAA,BCAAs and other amino acids,30 servings,6.32,32.99,30.99,16.50,31.99,Corvane Blending,8
+AMI-011,Creatine monohydrate,BCAAs and other amino acids,60 servings,5.20,27.99,26.99,13.99,26.99,Corvane Blending,8
+AMI-012,Fruit punch creatine monohydrate,BCAAs and other amino acids,60 servings,5.95,27.99,26.99,13.99,26.99,Corvane Blending,8
+AMI-013,Blue raspberry creatine monohydrate,BCAAs and other amino acids,60 servings,6.21,27.99,26.99,13.99,26.99,Corvane Blending,8
+AMI-014,Sour apple creatine gummies,BCAAs and other amino acids,90 gummies,5.82,29.99,27.99,14.99,28.99,Corvane Blending,8
+AMI-015,Glutamine,BCAAs and other amino acids,60 servings,4.90,24.99,23.99,12.49,23.99,Corvane Blending,8
+AMI-016,Beta-alanine,BCAAs and other amino acids,60 servings,4.84,22.99,21.99,11.49,21.99,Corvane Blending,8
+AMI-017,Citrulline malate,BCAAs and other amino acids,50 servings,5.08,26.99,25.99,13.49,25.99,Corvane Blending,8
+AMI-018,Taurine,BCAAs and other amino acids,100 servings,3.53,16.99,15.99,8.49,15.99,Corvane Blending,8
+AMI-019,L-carnitine,BCAAs and other amino acids,60 capsules,4.31,21.99,20.99,10.99,20.99,Corvane Blending,8
+AMI-020,HMB,BCAAs and other amino acids,60 capsules,5.74,29.99,27.99,14.99,28.99,Corvane Blending,8
+BAR-001,"Chocolate brownie protein bars, box of 12","Bars, shakers and accessories",12 bars,8.16,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-002,"Peanut butter protein bars, box of 12","Bars, shakers and accessories",12 bars,8.26,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-003,"Cookie dough protein bars, box of 12","Bars, shakers and accessories",12 bars,8.99,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-004,"Lemon cake protein bars, box of 12","Bars, shakers and accessories",12 bars,8.98,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-005,"Birthday cake protein bars, box of 12","Bars, shakers and accessories",12 bars,8.77,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-006,"White chocolate protein bars, box of 12","Bars, shakers and accessories",12 bars,9.04,29.99,27.99,14.99,28.99,Pellston Foods,7
+BAR-007,"Barbecue protein crisps, box of 8","Bars, shakers and accessories",8 bags,5.87,22.99,21.99,11.49,21.99,Pellston Foods,7
+BAR-008,"Sour cream protein crisps, box of 8","Bars, shakers and accessories",8 bags,6.41,22.99,21.99,11.49,21.99,Pellston Foods,7
+BAR-009,"Nacho protein crisps, box of 8","Bars, shakers and accessories",8 bags,6.68,22.99,21.99,11.49,21.99,Pellston Foods,7
+BAR-010,"Chocolate chip protein cookies, box of 12","Bars, shakers and accessories",12 cookies,7.60,27.99,26.99,13.99,26.99,Pellston Foods,7
+BAR-011,"Snickerdoodle protein cookies, box of 12","Bars, shakers and accessories",12 cookies,8.23,27.99,26.99,13.99,26.99,Pellston Foods,7
+BAR-012,Black shaker bottle,"Bars, shakers and accessories",24 oz,3.32,10.99,9.99,5.50,10.99,Orrick Trading,12
+BAR-013,White shaker bottle,"Bars, shakers and accessories",24 oz,3.15,10.99,9.99,5.50,10.99,Orrick Trading,12
+BAR-014,Blue shaker bottle,"Bars, shakers and accessories",24 oz,3.36,10.99,9.99,5.50,10.99,Orrick Trading,12
+BAR-015,Black steel shaker,"Bars, shakers and accessories",26 oz,6.94,24.99,23.99,12.49,23.99,Orrick Trading,12
+BAR-016,Silver steel shaker,"Bars, shakers and accessories",26 oz,7.09,24.99,23.99,12.49,23.99,Orrick Trading,12
+BAR-017,Pill organizer,"Bars, shakers and accessories",7 day,2.38,7.99,7.99,4.00,7.99,Orrick Trading,12
+BAR-018,Gym towel,"Bars, shakers and accessories",One size,3.37,12.99,11.99,6.50,12.99,Orrick Trading,12
+BAR-019,Lifting straps,"Bars, shakers and accessories",Pair,4.34,14.99,13.99,7.50,14.99,Orrick Trading,12
+BAR-020,Funnel and scoop set,"Bars, shakers and accessories",Set,2.04,6.99,6.99,3.50,6.99,Orrick Trading,12

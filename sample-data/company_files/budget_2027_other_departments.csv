@@ -1,0 +1,8 @@
+department,line,amount,basis,status
+Sales,Amazon sales,4200000,Level with the last 12 months,Received
+Sales,Wholesale sales,1800000,Level with the last 12 months,Received
+Sales,TikTok Shop sales,1200000,Level with the last 12 months,Received
+Operations,Product cost,28.0%,"Share of sales, last 12 months",Received
+Operations,Selling and delivery fees,12.9%,"Share of sales, last 12 months",Received
+People team,Salaries,2730000,42 staff,Received
+IT and office,"Rent, systems and other",1182000,Last year’s figure used,Late

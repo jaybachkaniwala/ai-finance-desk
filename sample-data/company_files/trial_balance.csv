@@ -1,0 +1,445 @@
+month,account,name,type,debit,credit
+2025-12,1000,Bank,Asset,691599.66,
+2025-12,1100,Wholesale customers owe us,Asset,160336.66,
+2025-12,1110,Shopify payouts on the way,Asset,25551.16,
+2025-12,1120,Amazon balance,Asset,28380.93,
+2025-12,1130,TikTok Shop balance,Asset,32984.26,
+2025-12,1200,Stock,Asset,615650.14,
+2025-12,1250,Paid to suppliers in advance,Asset,140924.16,
+2025-12,1500,Equipment,Asset,720000.00,
+2025-12,1590,Depreciation to date,Asset,,248000.00
+2025-12,2000,Supplier bills to pay,Liability,,99472.44
+2025-12,2100,Salaries owed,Liability,,59500.00
+2025-12,2200,Sales tax owed,Liability,,87447.74
+2025-12,2300,Income tax owed,Liability,200.00,
+2025-12,2500,Bank loan,Liability,,590000.00
+2025-12,3000,Owners’ equity,Equity,,1227273.06
+2025-12,3100,Payments to owners,Equity,,
+2025-12,4000,Website sales,Income,,447681.73
+2025-12,4010,Amazon sales,Income,,404250.08
+2025-12,4020,Wholesale sales,Income,,171351.02
+2025-12,4030,TikTok Shop sales,Income,,114556.54
+2025-12,4100,Website refunds,Income,13715.42,
+2025-12,4110,Amazon refunds,Income,10176.87,
+2025-12,4130,TikTok Shop refunds,Income,4038.47,
+2025-12,5000,Product cost,Cost,312627.37,
+2025-12,5100,Website fees,Cost,19528.47,
+2025-12,5110,Amazon fees,Cost,102980.25,
+2025-12,5120,Wholesale selling costs,Cost,9252.97,
+2025-12,5130,TikTok Shop fees,Cost,11051.82,
+2025-12,6000,Advertising,Cost,194234.00,
+2025-12,6100,Salaries,Cost,227500.00,
+2025-12,6200,Rent,Cost,38000.00,
+2025-12,6210,Packaging and supplies,Cost,21500.00,
+2025-12,6220,Software and systems,Cost,14500.00,
+2025-12,6230,"Insurance, utilities and other",Cost,24500.00,
+2025-12,7000,Depreciation,Cost,8000.00,
+2025-12,7100,Loan interest,Cost,3500.00,
+2025-12,7200,Income tax,Cost,18800.00,
+2026-01,1000,Bank,Asset,608356.70,
+2026-01,1100,Wholesale customers owe us,Asset,165402.18,
+2026-01,1110,Shopify payouts on the way,Asset,34709.84,
+2026-01,1120,Amazon balance,Asset,44457.99,
+2026-01,1130,TikTok Shop balance,Asset,14731.09,
+2026-01,1200,Stock,Asset,593182.10,
+2026-01,1250,Paid to suppliers in advance,Asset,137351.76,
+2026-01,1500,Equipment,Asset,720000.00,
+2026-01,1590,Depreciation to date,Asset,,256000.00
+2026-01,2000,Supplier bills to pay,Liability,,100776.24
+2026-01,2100,Salaries owed,Liability,28000.00,
+2026-01,2200,Sales tax owed,Liability,,24613.50
+2026-01,2300,Income tax owed,Liability,,18600.00
+2026-01,2500,Bank loan,Liability,,580000.00
+2026-01,3000,Owners’ equity,Equity,,1227273.06
+2026-01,3100,Payments to owners,Equity,,
+2026-01,4000,Website sales,Income,,834205.41
+2026-01,4010,Amazon sales,Income,,744393.15
+2026-01,4020,Wholesale sales,Income,,314672.47
+2026-01,4030,TikTok Shop sales,Income,,207715.21
+2026-01,4100,Website refunds,Income,25033.15,
+2026-01,4110,Amazon refunds,Income,18514.07,
+2026-01,4130,TikTok Shop refunds,Income,7357.21,
+2026-01,5000,Product cost,Cost,576795.81,
+2026-01,5100,Website fees,Cost,36412.74,
+2026-01,5110,Amazon fees,Cost,189610.61,
+2026-01,5120,Wholesale selling costs,Cost,16992.32,
+2026-01,5130,TikTok Shop fees,Cost,20035.80,
+2026-01,6000,Advertising,Cost,358764.00,
+2026-01,6100,Salaries,Cost,455000.00,
+2026-01,6200,Rent,Cost,76000.00,
+2026-01,6210,Packaging and supplies,Cost,43000.00,
+2026-01,6220,Software and systems,Cost,29000.00,
+2026-01,6230,"Insurance, utilities and other",Cost,49000.00,
+2026-01,7000,Depreciation,Cost,16000.00,
+2026-01,7100,Loan interest,Cost,6941.67,
+2026-01,7200,Income tax,Cost,37600.00,
+2026-02,1000,Bank,Asset,683976.15,
+2026-02,1100,Wholesale customers owe us,Asset,174173.52,
+2026-02,1110,Shopify payouts on the way,Asset,35775.01,
+2026-02,1120,Amazon balance,Asset,48072.94,
+2026-02,1130,TikTok Shop balance,Asset,16161.40,
+2026-02,1200,Stock,Asset,578570.52,
+2026-02,1250,Paid to suppliers in advance,Asset,139491.24,
+2026-02,1500,Equipment,Asset,720000.00,
+2026-02,1590,Depreciation to date,Asset,,264000.00
+2026-02,2000,Supplier bills to pay,Liability,,98934.84
+2026-02,2100,Salaries owed,Liability,10500.00,
+2026-02,2200,Sales tax owed,Liability,,48569.88
+2026-02,2300,Income tax owed,Liability,,37400.00
+2026-02,2500,Bank loan,Liability,,570000.00
+2026-02,3000,Owners’ equity,Equity,,1227273.06
+2026-02,3100,Payments to owners,Equity,,
+2026-02,4000,Website sales,Income,,1210666.79
+2026-02,4010,Amazon sales,Income,,1062328.91
+2026-02,4020,Wholesale sales,Income,,451600.90
+2026-02,4030,TikTok Shop sales,Income,,298558.73
+2026-02,4100,Website refunds,Income,36305.99,
+2026-02,4110,Amazon refunds,Income,26567.38,
+2026-02,4130,TikTok Shop refunds,Income,10393.04,
+2026-02,5000,Product cost,Cost,827693.99,
+2026-02,5100,Website fees,Cost,52846.26,
+2026-02,5110,Amazon fees,Cost,270647.66,
+2026-02,5120,Wholesale selling costs,Cost,24386.44,
+2026-02,5130,TikTok Shop fees,Cost,28816.57,
+2026-02,6000,Advertising,Cost,516230.00,
+2026-02,6100,Salaries,Cost,682500.00,
+2026-02,6200,Rent,Cost,114000.00,
+2026-02,6210,Packaging and supplies,Cost,64500.00,
+2026-02,6220,Software and systems,Cost,43500.00,
+2026-02,6230,"Insurance, utilities and other",Cost,73500.00,
+2026-02,7000,Depreciation,Cost,24000.00,
+2026-02,7100,Loan interest,Cost,10325.00,
+2026-02,7200,Income tax,Cost,56400.00,
+2026-03,1000,Bank,Asset,686155.26,
+2026-03,1100,Wholesale customers owe us,Asset,154806.81,
+2026-03,1110,Shopify payouts on the way,Asset,28201.80,
+2026-03,1120,Amazon balance,Asset,70393.42,
+2026-03,1130,TikTok Shop balance,Asset,25680.82,
+2026-03,1200,Stock,Asset,632260.04,
+2026-03,1250,Paid to suppliers in advance,Asset,138555.72,
+2026-03,1500,Equipment,Asset,720000.00,
+2026-03,1590,Depreciation to date,Asset,,272000.00
+2026-03,2000,Supplier bills to pay,Liability,,182268.16
+2026-03,2100,Salaries owed,Liability,,7000.00
+2026-03,2200,Sales tax owed,Liability,,73840.43
+2026-03,2300,Income tax owed,Liability,,56200.00
+2026-03,2500,Bank loan,Liability,,560000.00
+2026-03,3000,Owners’ equity,Equity,,1227273.06
+2026-03,3100,Payments to owners,Equity,130000.00,
+2026-03,4000,Website sales,Income,,1607971.93
+2026-03,4010,Amazon sales,Income,,1399638.51
+2026-03,4020,Wholesale sales,Income,,601750.29
+2026-03,4030,TikTok Shop sales,Income,,397851.98
+2026-03,4100,Website refunds,Income,48389.51,
+2026-03,4110,Amazon refunds,Income,35018.61,
+2026-03,4130,TikTok Shop refunds,Income,13842.73,
+2026-03,5000,Product cost,Cost,1095763.87,
+2026-03,5100,Website fees,Cost,70181.23,
+2026-03,5110,Amazon fees,Cost,356556.09,
+2026-03,5120,Wholesale selling costs,Cost,32494.52,
+2026-03,5130,TikTok Shop fees,Cost,38400.93,
+2026-03,6000,Advertising,Cost,684243.00,
+2026-03,6100,Salaries,Cost,910000.00,
+2026-03,6200,Rent,Cost,152000.00,
+2026-03,6210,Packaging and supplies,Cost,86000.00,
+2026-03,6220,Software and systems,Cost,58000.00,
+2026-03,6230,"Insurance, utilities and other",Cost,98000.00,
+2026-03,7000,Depreciation,Cost,32000.00,
+2026-03,7100,Loan interest,Cost,13650.00,
+2026-03,7200,Income tax,Cost,75200.00,
+2026-04,1000,Bank,Asset,433566.79,
+2026-04,1100,Wholesale customers owe us,Asset,165402.63,
+2026-04,1110,Shopify payouts on the way,Asset,24017.89,
+2026-04,1120,Amazon balance,Asset,86708.84,
+2026-04,1130,TikTok Shop balance,Asset,11875.55,
+2026-04,1200,Stock,Asset,749180.80,
+2026-04,1250,Paid to suppliers in advance,Asset,145082.04,
+2026-04,1500,Equipment,Asset,720000.00,
+2026-04,1590,Depreciation to date,Asset,,280000.00
+2026-04,2000,Supplier bills to pay,Liability,,97635.12
+2026-04,2100,Salaries owed,Liability,,24500.00
+2026-04,2200,Sales tax owed,Liability,,24365.58
+2026-04,2300,Income tax owed,Liability,,20000.00
+2026-04,2500,Bank loan,Liability,,550000.00
+2026-04,3000,Owners’ equity,Equity,,1227273.06
+2026-04,3100,Payments to owners,Equity,130000.00,
+2026-04,4000,Website sales,Income,,1990874.26
+2026-04,4010,Amazon sales,Income,,1730184.96
+2026-04,4020,Wholesale sales,Income,,744494.69
+2026-04,4030,TikTok Shop sales,Income,,494800.36
+2026-04,4100,Website refunds,Income,59865.26,
+2026-04,4110,Amazon refunds,Income,43265.81,
+2026-04,4130,TikTok Shop refunds,Income,17235.47,
+2026-04,5000,Product cost,Cost,1354437.35,
+2026-04,5100,Website fees,Cost,86895.43,
+2026-04,5110,Amazon fees,Cost,440721.31,
+2026-04,5120,Wholesale selling costs,Cost,40202.73,
+2026-04,5130,TikTok Shop fees,Cost,47756.46,
+2026-04,6000,Advertising,Cost,846997.00,
+2026-04,6100,Salaries,Cost,1137500.00,
+2026-04,6200,Rent,Cost,190000.00,
+2026-04,6210,Packaging and supplies,Cost,107500.00,
+2026-04,6220,Software and systems,Cost,72500.00,
+2026-04,6230,"Insurance, utilities and other",Cost,122500.00,
+2026-04,7000,Depreciation,Cost,40000.00,
+2026-04,7100,Loan interest,Cost,16916.67,
+2026-04,7200,Income tax,Cost,94000.00,
+2026-05,1000,Bank,Asset,497219.14,
+2026-05,1100,Wholesale customers owe us,Asset,162042.55,
+2026-05,1110,Shopify payouts on the way,Asset,49726.71,
+2026-05,1120,Amazon balance,Asset,108805.72,
+2026-05,1130,TikTok Shop balance,Asset,19619.86,
+2026-05,1200,Stock,Asset,728391.53,
+2026-05,1250,Paid to suppliers in advance,Asset,151922.76,
+2026-05,1500,Equipment,Asset,720000.00,
+2026-05,1590,Depreciation to date,Asset,,288000.00
+2026-05,2000,Supplier bills to pay,Liability,,99672.96
+2026-05,2100,Salaries owed,Liability,,42000.00
+2026-05,2200,Sales tax owed,Liability,,48977.12
+2026-05,2300,Income tax owed,Liability,,38800.00
+2026-05,2500,Bank loan,Liability,,540000.00
+2026-05,3000,Owners’ equity,Equity,,1227273.06
+2026-05,3100,Payments to owners,Equity,130000.00,
+2026-05,4000,Website sales,Income,,2377375.13
+2026-05,4010,Amazon sales,Income,,2071650.78
+2026-05,4020,Wholesale sales,Income,,891509.33
+2026-05,4030,TikTok Shop sales,Income,,593375.89
+2026-05,4100,Website refunds,Income,71189.95,
+2026-05,4110,Amazon refunds,Income,51732.06,
+2026-05,4130,TikTok Shop refunds,Income,20838.11,
+2026-05,5000,Product cost,Cost,1619981.62,
+2026-05,5100,Website fees,Cost,103778.33,
+2026-05,5110,Amazon fees,Cost,527790.64,
+2026-05,5120,Wholesale selling costs,Cost,48141.53,
+2026-05,5130,TikTok Shop fees,Cost,57253.76,
+2026-05,6000,Advertising,Cost,1013275.00,
+2026-05,6100,Salaries,Cost,1365000.00,
+2026-05,6200,Rent,Cost,228000.00,
+2026-05,6210,Packaging and supplies,Cost,129000.00,
+2026-05,6220,Software and systems,Cost,87000.00,
+2026-05,6230,"Insurance, utilities and other",Cost,147000.00,
+2026-05,7000,Depreciation,Cost,48000.00,
+2026-05,7100,Loan interest,Cost,20125.00,
+2026-05,7200,Income tax,Cost,112800.00,
+2026-06,1000,Bank,Asset,297753.06,
+2026-06,1100,Wholesale customers owe us,Asset,146953.31,
+2026-06,1110,Shopify payouts on the way,Asset,25717.60,
+2026-06,1120,Amazon balance,Asset,126184.33,
+2026-06,1130,TikTok Shop balance,Asset,25688.81,
+2026-06,1200,Stock,Asset,749385.29,
+2026-06,1250,Paid to suppliers in advance,Asset,155038.80,
+2026-06,1500,Equipment,Asset,870000.00,
+2026-06,1590,Depreciation to date,Asset,,296000.00
+2026-06,2000,Supplier bills to pay,Liability,,125197.32
+2026-06,2100,Salaries owed,Liability,,59500.00
+2026-06,2200,Sales tax owed,Liability,,72953.59
+2026-06,2300,Income tax owed,Liability,,2600.00
+2026-06,2500,Bank loan,Liability,,530000.00
+2026-06,3000,Owners’ equity,Equity,,1227273.06
+2026-06,3100,Payments to owners,Equity,230000.00,
+2026-06,4000,Website sales,Income,,2754353.75
+2026-06,4010,Amazon sales,Income,,2398167.59
+2026-06,4020,Wholesale sales,Income,,1033423.34
+2026-06,4030,TikTok Shop sales,Income,,690881.18
+2026-06,4100,Website refunds,Income,82673.59,
+2026-06,4110,Amazon refunds,Income,59932.34,
+2026-06,4130,TikTok Shop refunds,Income,24171.85,
+2026-06,5000,Product cost,Cost,1876107.94,
+2026-06,5100,Website fees,Cost,120225.62,
+2026-06,5110,Amazon fees,Cost,610909.50,
+2026-06,5120,Wholesale selling costs,Cost,55804.88,
+2026-06,5130,TikTok Shop fees,Cost,66670.91,
+2026-06,6000,Advertising,Cost,1174257.00,
+2026-06,6100,Salaries,Cost,1592500.00,
+2026-06,6200,Rent,Cost,266000.00,
+2026-06,6210,Packaging and supplies,Cost,150500.00,
+2026-06,6220,Software and systems,Cost,101500.00,
+2026-06,6230,"Insurance, utilities and other",Cost,171500.00,
+2026-06,7000,Depreciation,Cost,56000.00,
+2026-06,7100,Loan interest,Cost,23275.00,
+2026-06,7200,Income tax,Cost,131600.00,
+2026-07,1000,Bank,Asset,291944.07,
+2026-07,1100,Wholesale customers owe us,Asset,143985.01,
+2026-07,1110,Shopify payouts on the way,Asset,24339.44,
+2026-07,1120,Amazon balance,Asset,39032.50,
+2026-07,1130,TikTok Shop balance,Asset,12941.56,
+2026-07,1200,Stock,Asset,748293.40,
+2026-07,1250,Paid to suppliers in advance,Asset,163095.36,
+2026-07,1500,Equipment,Asset,870000.00,
+2026-07,1590,Depreciation to date,Asset,,304000.00
+2026-07,2000,Supplier bills to pay,Liability,,107868.96
+2026-07,2100,Salaries owed,Liability,28000.00,
+2026-07,2200,Sales tax owed,Liability,,24024.95
+2026-07,2300,Income tax owed,Liability,,21400.00
+2026-07,2500,Bank loan,Liability,,520000.00
+2026-07,3000,Owners’ equity,Equity,,1227273.06
+2026-07,3100,Payments to owners,Equity,230000.00,
+2026-07,4000,Website sales,Income,,3131768.16
+2026-07,4010,Amazon sales,Income,,2743134.92
+2026-07,4020,Wholesale sales,Income,,1173554.24
+2026-07,4030,TikTok Shop sales,Income,,791779.02
+2026-07,4100,Website refunds,Income,93853.84,
+2026-07,4110,Amazon refunds,Income,68586.50,
+2026-07,4130,TikTok Shop refunds,Income,27826.47,
+2026-07,5000,Product cost,Cost,2140107.59,
+2026-07,5100,Website fees,Cost,136706.16,
+2026-07,5110,Amazon fees,Cost,698814.57,
+2026-07,5120,Wholesale selling costs,Cost,63371.93,
+2026-07,5130,TikTok Shop fees,Cost,76395.24,
+2026-07,6000,Advertising,Cost,1338743.00,
+2026-07,6100,Salaries,Cost,1820000.00,
+2026-07,6200,Rent,Cost,304000.00,
+2026-07,6210,Packaging and supplies,Cost,172000.00,
+2026-07,6220,Software and systems,Cost,116000.00,
+2026-07,6230,"Insurance, utilities and other",Cost,196000.00,
+2026-07,7000,Depreciation,Cost,64000.00,
+2026-07,7100,Loan interest,Cost,26366.67,
+2026-07,7200,Income tax,Cost,150400.00,
+2026-08,1000,Bank,Asset,307172.31,
+2026-08,1100,Wholesale customers owe us,Asset,165955.89,
+2026-08,1110,Shopify payouts on the way,Asset,25962.38,
+2026-08,1120,Amazon balance,Asset,67752.04,
+2026-08,1130,TikTok Shop balance,Asset,21869.78,
+2026-08,1200,Stock,Asset,776478.56,
+2026-08,1250,Paid to suppliers in advance,Asset,194645.88,
+2026-08,1500,Equipment,Asset,870000.00,
+2026-08,1590,Depreciation to date,Asset,,312000.00
+2026-08,2000,Supplier bills to pay,Liability,,136947.60
+2026-08,2100,Salaries owed,Liability,10500.00,
+2026-08,2200,Sales tax owed,Liability,,48741.66
+2026-08,2300,Income tax owed,Liability,,40200.00
+2026-08,2500,Bank loan,Liability,,510000.00
+2026-08,3000,Owners’ equity,Equity,,1227273.06
+2026-08,3100,Payments to owners,Equity,230000.00,
+2026-08,4000,Website sales,Income,,3520341.03
+2026-08,4010,Amazon sales,Income,,3094154.78
+2026-08,4020,Wholesale sales,Income,,1327653.02
+2026-08,4030,TikTok Shop sales,Income,,891922.09
+2026-08,4100,Website refunds,Income,105647.45,
+2026-08,4110,Amazon refunds,Income,77458.63,
+2026-08,4130,TikTok Shop refunds,Income,31120.21,
+2026-08,5000,Product cost,Cost,2411965.39,
+2026-08,5100,Website fees,Cost,153661.22,
+2026-08,5110,Amazon fees,Cost,788199.04,
+2026-08,5120,Wholesale selling costs,Cost,71693.28,
+2026-08,5130,TikTok Shop fees,Cost,86080.18,
+2026-08,6000,Advertising,Cost,1508471.00,
+2026-08,6100,Salaries,Cost,2047500.00,
+2026-08,6200,Rent,Cost,342000.00,
+2026-08,6210,Packaging and supplies,Cost,193500.00,
+2026-08,6220,Software and systems,Cost,130500.00,
+2026-08,6230,"Insurance, utilities and other",Cost,220500.00,
+2026-08,7000,Depreciation,Cost,72000.00,
+2026-08,7100,Loan interest,Cost,29400.00,
+2026-08,7200,Income tax,Cost,169200.00,
+2026-09,1000,Bank,Asset,240360.03,
+2026-09,1100,Wholesale customers owe us,Asset,157979.39,
+2026-09,1110,Shopify payouts on the way,Asset,26472.52,
+2026-09,1120,Amazon balance,Asset,87715.16,
+2026-09,1130,TikTok Shop balance,Asset,31546.67,
+2026-09,1200,Stock,Asset,826231.61,
+2026-09,1250,Paid to suppliers in advance,Asset,150507.84,
+2026-09,1500,Equipment,Asset,870000.00,
+2026-09,1590,Depreciation to date,Asset,,320000.00
+2026-09,2000,Supplier bills to pay,Liability,,136106.40
+2026-09,2100,Salaries owed,Liability,,7000.00
+2026-09,2200,Sales tax owed,Liability,,74874.54
+2026-09,2300,Income tax owed,Liability,,4000.00
+2026-09,2500,Bank loan,Liability,,500000.00
+2026-09,3000,Owners’ equity,Equity,,1227273.06
+2026-09,3100,Payments to owners,Equity,335000.00,
+2026-09,4000,Website sales,Income,,3931061.39
+2026-09,4010,Amazon sales,Income,,3462578.84
+2026-09,4020,Wholesale sales,Income,,1477429.15
+2026-09,4030,TikTok Shop sales,Income,,998633.60
+2026-09,4100,Website refunds,Income,118000.69,
+2026-09,4110,Amazon refunds,Income,86609.71,
+2026-09,4130,TikTok Shop refunds,Income,34903.77,
+2026-09,5000,Product cost,Cost,2692964.62,
+2026-09,5100,Website fees,Cost,171587.73,
+2026-09,5110,Amazon fees,Cost,887267.07,
+2026-09,5120,Wholesale selling costs,Cost,79781.19,
+2026-09,5130,TikTok Shop fees,Cost,96372.98,
+2026-09,6000,Advertising,Cost,1685281.00,
+2026-09,6100,Salaries,Cost,2275000.00,
+2026-09,6200,Rent,Cost,380000.00,
+2026-09,6210,Packaging and supplies,Cost,215000.00,
+2026-09,6220,Software and systems,Cost,145000.00,
+2026-09,6230,"Insurance, utilities and other",Cost,245000.00,
+2026-09,7000,Depreciation,Cost,80000.00,
+2026-09,7100,Loan interest,Cost,32375.00,
+2026-09,7200,Income tax,Cost,188000.00,
+2026-10,1000,Bank,Asset,188929.22,
+2026-10,1100,Wholesale customers owe us,Asset,167390.89,
+2026-10,1110,Shopify payouts on the way,Asset,38907.13,
+2026-10,1120,Amazon balance,Asset,112203.21,
+2026-10,1130,TikTok Shop balance,Asset,19052.09,
+2026-10,1200,Stock,Asset,790316.88,
+2026-10,1250,Paid to suppliers in advance,Asset,239990.76,
+2026-10,1500,Equipment,Asset,870000.00,
+2026-10,1590,Depreciation to date,Asset,,328000.00
+2026-10,2000,Supplier bills to pay,Liability,,105854.64
+2026-10,2100,Salaries owed,Liability,,24500.00
+2026-10,2200,Sales tax owed,Liability,,27727.37
+2026-10,2300,Income tax owed,Liability,,22800.00
+2026-10,2500,Bank loan,Liability,,490000.00
+2026-10,3000,Owners’ equity,Equity,,1227273.06
+2026-10,3100,Payments to owners,Equity,335000.00,
+2026-10,4000,Website sales,Income,,4366655.22
+2026-10,4010,Amazon sales,Income,,3837178.40
+2026-10,4020,Wholesale sales,Income,,1634237.21
+2026-10,4030,TikTok Shop sales,Income,,1107459.25
+2026-10,4100,Website refunds,Income,130921.91,
+2026-10,4110,Amazon refunds,Income,95896.79,
+2026-10,4130,TikTok Shop refunds,Income,38976.22,
+2026-10,5000,Product cost,Cost,2985241.83,
+2026-10,5100,Website fees,Cost,190608.00,
+2026-10,5110,Amazon fees,Cost,988109.41,
+2026-10,5120,Wholesale selling costs,Cost,88248.81,
+2026-10,5130,TikTok Shop fees,Cost,106848.33,
+2026-10,6000,Advertising,Cost,1868952.00,
+2026-10,6100,Salaries,Cost,2502500.00,
+2026-10,6200,Rent,Cost,418000.00,
+2026-10,6210,Packaging and supplies,Cost,236500.00,
+2026-10,6220,Software and systems,Cost,159500.00,
+2026-10,6230,"Insurance, utilities and other",Cost,269500.00,
+2026-10,7000,Depreciation,Cost,88000.00,
+2026-10,7100,Loan interest,Cost,35291.67,
+2026-10,7200,Income tax,Cost,206800.00,
+2026-11,1000,Bank,Asset,211036.41,
+2026-11,1100,Wholesale customers owe us,Asset,177458.52,
+2026-11,1110,Shopify payouts on the way,Asset,64162.39,
+2026-11,1120,Amazon balance,Asset,199528.37,
+2026-11,1130,TikTok Shop balance,Asset,48191.19,
+2026-11,1200,Stock,Asset,921063.70,
+2026-11,1250,Paid to suppliers in advance,Asset,89968.20,
+2026-11,1500,Equipment,Asset,1140000.00,
+2026-11,1590,Depreciation to date,Asset,,336000.00
+2026-11,2000,Supplier bills to pay,Liability,,266067.27
+2026-11,2100,Salaries owed,Liability,,42000.00
+2026-11,2200,Sales tax owed,Liability,,64742.61
+2026-11,2300,Income tax owed,Liability,,41600.00
+2026-11,2500,Bank loan,Liability,,480000.00
+2026-11,3000,Owners’ equity,Equity,,1227273.06
+2026-11,3100,Payments to owners,Equity,335000.00,
+2026-11,4000,Website sales,Income,,4943695.46
+2026-11,4010,Amazon sales,Income,,4307632.87
+2026-11,4020,Wholesale sales,Income,,1800063.62
+2026-11,4030,TikTok Shop sales,Income,,1243446.56
+2026-11,4100,Website refunds,Income,141376.02,
+2026-11,4110,Amazon refunds,Income,107602.41,
+2026-11,4130,TikTok Shop refunds,Income,43524.47,
+2026-11,5000,Product cost,Cost,3360553.04,
+2026-11,5100,Website fees,Cost,215999.55,
+2026-11,5110,Amazon fees,Cost,1108112.52,
+2026-11,5120,Wholesale selling costs,Cost,97203.44,
+2026-11,5130,TikTok Shop fees,Cost,119992.22,
+2026-11,6000,Advertising,Cost,2099999.00,
+2026-11,6100,Salaries,Cost,2730000.00,
+2026-11,6200,Rent,Cost,456000.00,
+2026-11,6210,Packaging and supplies,Cost,258000.00,
+2026-11,6220,Software and systems,Cost,174000.00,
+2026-11,6230,"Insurance, utilities and other",Cost,294000.00,
+2026-11,7000,Depreciation,Cost,96000.00,
+2026-11,7100,Loan interest,Cost,38150.00,
+2026-11,7200,Income tax,Cost,225600.00,

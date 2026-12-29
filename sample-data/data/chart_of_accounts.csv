@@ -1,0 +1,38 @@
+account,name,type
+1000,Bank,Asset
+1100,Wholesale customers owe us,Asset
+1110,Shopify payouts on the way,Asset
+1120,Amazon balance,Asset
+1130,TikTok Shop balance,Asset
+1200,Stock,Asset
+1250,Paid to suppliers in advance,Asset
+1500,Equipment,Asset
+1590,Depreciation to date,Asset
+2000,Supplier bills to pay,Liability
+2100,Salaries owed,Liability
+2200,Sales tax owed,Liability
+2300,Income tax owed,Liability
+2500,Bank loan,Liability
+3000,Owners’ equity,Equity
+3100,Payments to owners,Equity
+4000,Website sales,Income
+4010,Amazon sales,Income
+4020,Wholesale sales,Income
+4030,TikTok Shop sales,Income
+4100,Website refunds,Income
+4110,Amazon refunds,Income
+4130,TikTok Shop refunds,Income
+5000,Product cost,Cost
+5100,Website fees,Cost
+5110,Amazon fees,Cost
+5120,Wholesale selling costs,Cost
+5130,TikTok Shop fees,Cost
+6000,Advertising,Cost
+6100,Salaries,Cost
+6200,Rent,Cost
+6210,Packaging and supplies,Cost
+6220,Software and systems,Cost
+6230,"Insurance, utilities and other",Cost
+7000,Depreciation,Cost
+7100,Loan interest,Cost
+7200,Income tax,Cost
