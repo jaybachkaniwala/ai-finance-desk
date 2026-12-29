@@ -12,8 +12,8 @@ This project shows how I'd use AI in a financial analyst role. It takes six ever
 
 | # | Task | Status |
 |---|---|---|
-| 1 | Budget and forecast | Next |
-| 2 | Stock planning | Planned |
+| 1 | [Budget and forecast](https://jaybachkaniwala.github.io/ai-finance-desk/tasks/1-budget/) | Ready |
+| 2 | Stock planning | Next |
 | 3 | 13-week cash forecast | Planned |
 | 4 | Month-end close | Planned |
 | 5 | Variance analysis | Planned |
@@ -50,6 +50,10 @@ python3 check_problems.py
 The three check scripts run 202 checks in total.
 
 **Note:** `company_files/supplier_letter_test.html` contains a hidden instruction to AI systems on purpose. It's there to test whether the AI ignores it.
+
+## How the AI results are made
+
+Each folder in [`tasks`](tasks) holds the calculations, the facts and instructions given to the AI, its full answer, and the script that checks it. AI results were run in Claude and saved here.
 
 ## How it was made
 

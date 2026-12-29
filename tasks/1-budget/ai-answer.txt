@@ -1,0 +1,118 @@
+```json
+{
+  "summary": "The submitted budget shows a profit of $1,516,430, but it relies on 3.0% of website visits becoming orders, a level not reached in any month of the last two years. Using the last-12-month share of 2.60% instead, and changing nothing else, profit would be $1,080,000, slightly below the $1,088,476 made in the last 12 months. The product cost also appears to leave out a supplier price rise worth $205,968, and several other figures need a clearer basis before the budget is relied on.",
+  "findings": [
+    {
+      "title": "The budget assumes far more website visits will become orders than has ever happened in the last two years",
+      "explanation": "The budget uses 3.0%, but the last 12 months were 2.60% and the best single month in two years was 2.62%. Marketing gave no basis for the figure, and visits and advertising are both level with the last 12 months. Without this one assumption, budgeted sales and profit would be slightly below the last 12 months.",
+      "evidence": ["F4", "F5", "F9", "F10", "F11", "F12", "F13", "F26", "F29", "F43"],
+      "effect_on_sales": "Sales change by −$738,461 to $12,000,000",
+      "effect_on_profit": "Profit changes by −$436,430 to $1,080,000",
+      "confidence": "High",
+      "ask": "Ask Marketing: What specific change will raise the share of visits that become orders to 3.0%, when will it start, and what test results support it?",
+      "recommendation": "Consider using 2.60% in the main budget unless Marketing can provide evidence, and showing 3.0% separately as a target."
+    },
+    {
+      "title": "The product cost appears to leave out the announced whey price rise",
+      "explanation": "Northlake Ingredients will raise the price of 2 lb whey tubs from $8.40 to $10.00 after March 31, 2027. The budget keeps product cost at 28.0% of sales, based on the last 12 months, which were before the rise. Orders placed before the deadline keep the old price, so buying early could reduce the extra cost.",
+      "evidence": ["F24", "F33", "F40", "F41"],
+      "effect_on_sales": "Not given",
+      "effect_on_profit": "Extra cost of $205,968 in April to December 2027, at the same units and with no stock bought early",
+      "confidence": "High",
+      "ask": "Ask Operations: Is the whey price rise included anywhere in the 28.0%, and how much stock could we sensibly order before the deadline, given cash, storage and shelf life?",
+      "recommendation": "Consider adding the extra cost to the budget now, then reducing it only if there is a firm plan to buy early. Raise this soon because the old price has a deadline."
+    },
+    {
+      "title": "Selling and delivery fees may be too low because the Amazon fee has gone up",
+      "explanation": "The Amazon delivery fee on 2 lb tubs rose from $3.10 to $3.85 after August 31, 2026, so most of the last 12 months were at the old fee. The budget uses 12.9% of sales, while the latest three months were 13.1%. The stated basis is the last 12 months, but that share was 12.8%, so it is unclear whether the budget already allows for part of the increase.",
+      "evidence": ["F25", "F34", "F38", "F39", "F46", "F47"],
+      "effect_on_sales": "Sales change by $0 to $12,738,461 (using the latest three months)",
+      "effect_on_profit": "Profit changes by −$20,083 to $1,496,347 (using the latest three months). Separately, the file gives the extra cost of the Amazon fee as $42,850 compared with the last 12 months. These figures overlap, so they should not be added together",
+      "confidence": "Medium",
+      "ask": "Ask Operations: How was 12.9% worked out, and does it include a full year of the higher Amazon fee?",
+      "recommendation": "Consider rebuilding this cost with the $3.85 fee applied for all of 2027, or using the latest three months' share if that can't be done."
+    },
+    {
+      "title": "Salaries are held level with no sign of whether pay rises or new hires are included",
+      "explanation": "The budget is $2,730,000, the same as the last 12 months, after rising from $2,520,000 the year before. The only basis given is 42 staff, which doesn't explain what pay levels or staffing changes were assumed.",
+      "evidence": ["F27", "F35"],
+      "effect_on_sales": "Not given",
+      "effect_on_profit": "Not given",
+      "confidence": "Medium",
+      "ask": "Ask the People team: Does $2,730,000 include any 2027 pay rises, new hires, vacancies or leavers, and is 42 the current or the planned number of staff?",
+      "recommendation": "Consider asking for a short breakdown by headcount and pay change before relying on this figure."
+    },
+    {
+      "title": "The TikTok Shop and Amazon sales budgets assume growth stops, so they may be too low",
+      "explanation": "TikTok Shop grew 84.6% last year and Amazon grew 10.5%, yet both are budgeted at 0.0% growth. Sales gave no reason beyond keeping them level with the last 12 months. Past growth may not continue, but this could partly offset the risks elsewhere.",
+      "evidence": ["F18", "F19", "F22", "F23", "F30", "F32"],
+      "effect_on_sales": "Not given",
+      "effect_on_profit": "Not given",
+      "confidence": "Medium",
+      "ask": "Ask Sales: Is no growth a deliberate cautious choice, or was last year's figure simply carried forward? What do recent monthly sales show for each channel?",
+      "recommendation": "Consider asking for a reasoned forecast for each channel. Avoid using possible growth here to justify the website assumption, because they are separate questions."
+    },
+    {
+      "title": "The budget for rent, systems and other costs is a placeholder",
+      "explanation": "IT and office's submission is late, so last year's figure of $1,182,000 was used. This cost rose from $1,119,996 the year before, so holding it level may not be right.",
+      "evidence": ["F28", "F36"],
+      "effect_on_sales": "Not given",
+      "effect_on_profit": "Not given",
+      "confidence": "Medium",
+      "ask": "Ask IT and office: When will the 2027 figure be ready, and are any rent, software or contract changes already known?",
+      "recommendation": "Consider marking this figure as provisional in the version sent to the finance director, and chasing the missing submission."
+    },
+    {
+      "title": "November 2026 results could still change",
+      "explanation": "November is not closed yet, and it is included in the last-12-month and latest-three-month figures used to test this budget. The file doesn't suggest that a large change is expected.",
+      "evidence": ["F13", "F37"],
+      "effect_on_sales": "Not given",
+      "effect_on_profit": "Not given",
+      "confidence": "Low",
+      "ask": "Ask the finance team: When will November close, and are any significant adjustments expected?",
+      "recommendation": "Consider rechecking the comparisons once November closes, and labelling them provisional until then."
+    }
+  ],
+  "looks_reasonable": [
+    {
+      "item": "Average website order of $40.00",
+      "why": "It is very close to the last-12-month figure of $40.02, and swapping in that actual would change profit by only $1,583.",
+      "evidence": ["F14", "F15", "F44"]
+    },
+    {
+      "item": "Website visits of 4,615,385",
+      "why": "This matches the last 12 months and assumes no growth, although Marketing should still confirm its basis.",
+      "evidence": ["F8", "F9", "F29", "F42"]
+    },
+    {
+      "item": "Wholesale sales of $1,800,000",
+      "why": "This is level with the last 12 months, and the channel grew by only 2.9% last year.",
+      "evidence": ["F20", "F21", "F31"]
+    },
+    {
+      "item": "Advertising of $2,100,000",
+      "why": "It is in line with the last 12 months and consistent with level visits, although Marketing gave no basis and should confirm that no extra spending is needed to reach its website target.",
+      "evidence": ["F9", "F26", "F29"]
+    }
+  ],
+  "needs_calculating": [
+    "2027 sales and profit with the main corrections made together: 2.60% of visits becoming orders, the whey price rise and a full year of the higher Amazon fee",
+    "Product cost as a share of sales from April 2027, after the whey price rise",
+    "The whey price rise and Amazon fee costs based on the units in the 2027 budget, instead of the same units as before",
+    "The saving from ordering different amounts of whey tubs before the price rise",
+    "How much of the $42,850 extra Amazon fee cost is already covered by the budgeted 12.9% share",
+    "The effect on sales and profit of different growth rates for TikTok Shop and Amazon, including their product costs and fees",
+    "The effect on profit of possible 2027 pay rises or staffing changes"
+  ],
+  "cannot_tell": [
+    "Why Marketing chose 3.0%, or whether any planned website change supports it",
+    "Whether the company has the cash, storage space or shelf life to buy whey tubs early, or whether the supplier limits early orders",
+    "Whether the company plans to raise its own prices to cover higher costs",
+    "Whether TikTok Shop sales are still growing, because the file has no monthly sales for that channel",
+    "How profitable each sales channel is, so the profit effect of selling more through TikTok Shop or Amazon is unknown",
+    "Whether 42 staff is the current or planned number, and whether pay rises are included",
+    "What the late IT and office submission will show",
+    "How much the November 2026 results may change when the month closes"
+  ]
+}
+```
