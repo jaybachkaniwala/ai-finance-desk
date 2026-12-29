@@ -1,0 +1,237 @@
+[
+ {
+  "id": "F1",
+  "text": "Total sales in the submitted budget",
+  "value": "$12,738,461"
+ },
+ {
+  "id": "F2",
+  "text": "Gross profit in the submitted budget",
+  "value": "$7,528,430"
+ },
+ {
+  "id": "F3",
+  "text": "Profit in the submitted budget",
+  "value": "$1,516,430"
+ },
+ {
+  "id": "F4",
+  "text": "Total sales, last 12 months",
+  "value": "$12,002,334"
+ },
+ {
+  "id": "F5",
+  "text": "Profit, last 12 months",
+  "value": "$1,088,476"
+ },
+ {
+  "id": "F6",
+  "text": "Total sales, the 12 months before that",
+  "value": "$10,600,026"
+ },
+ {
+  "id": "F7",
+  "text": "Profit, the 12 months before that",
+  "value": "$802,572"
+ },
+ {
+  "id": "F8",
+  "text": "Budgeted visits",
+  "value": "4,615,385"
+ },
+ {
+  "id": "F9",
+  "text": "Visits: earlier year, last 12 months",
+  "value": "4,357,000 then 4,615,385"
+ },
+ {
+  "id": "F10",
+  "text": "Budgeted share of visits that become orders",
+  "value": "3.0%"
+ },
+ {
+  "id": "F11",
+  "text": "Share of visits that became orders: earlier year, last 12 months",
+  "value": "2.55% then 2.60%"
+ },
+ {
+  "id": "F12",
+  "text": "Highest and lowest single month in the last two years",
+  "value": "2.62% and 2.52%"
+ },
+ {
+  "id": "F13",
+  "text": "Share of visits that became orders, latest three months",
+  "value": "2026-09 2.61%, 2026-10 2.60%, 2026-11 2.62%"
+ },
+ {
+  "id": "F14",
+  "text": "Budgeted average order",
+  "value": "$40.00"
+ },
+ {
+  "id": "F15",
+  "text": "Average order: earlier year, last 12 months",
+  "value": "$39.60 then $40.02"
+ },
+ {
+  "id": "F16",
+  "text": "Budgeted website sales",
+  "value": "$5,538,461"
+ },
+ {
+  "id": "F17",
+  "text": "Website sales: earlier year, last 12 months",
+  "value": "$4,399,989 then $4,802,320"
+ },
+ {
+  "id": "F18",
+  "text": "Amazon: earlier year, last 12 months, 2027 budget",
+  "value": "$3,800,014, $4,200,030, $4,200,000"
+ },
+ {
+  "id": "F19",
+  "text": "Amazon: growth last year, growth in the budget",
+  "value": "10.5% and 0.0%"
+ },
+ {
+  "id": "F20",
+  "text": "Wholesale: earlier year, last 12 months, 2027 budget",
+  "value": "$1,750,005, $1,800,062, $1,800,000"
+ },
+ {
+  "id": "F21",
+  "text": "Wholesale: growth last year, growth in the budget",
+  "value": "2.9% and 0.0%"
+ },
+ {
+  "id": "F22",
+  "text": "TikTok Shop: earlier year, last 12 months, 2027 budget",
+  "value": "$650,016, $1,199,923, $1,200,000"
+ },
+ {
+  "id": "F23",
+  "text": "TikTok Shop: growth last year, growth in the budget",
+  "value": "84.6% and 0.0%"
+ },
+ {
+  "id": "F24",
+  "text": "Product cost as a share of sales: budget, last 12 months, latest three months",
+  "value": "28.0%, 28.0%, 28.0%"
+ },
+ {
+  "id": "F25",
+  "text": "Selling and delivery fees as a share of sales: budget, last 12 months, latest three months",
+  "value": "12.9%, 12.8%, 13.1%"
+ },
+ {
+  "id": "F26",
+  "text": "Advertising: earlier year, last 12 months, 2027 budget",
+  "value": "$1,800,000, $2,099,999, $2,100,000"
+ },
+ {
+  "id": "F27",
+  "text": "Salaries: earlier year, last 12 months, 2027 budget",
+  "value": "$2,520,000, $2,730,000, $2,730,000"
+ },
+ {
+  "id": "F28",
+  "text": "Rent, systems and other: earlier year, last 12 months, 2027 budget",
+  "value": "$1,119,996, $1,182,000, $1,182,000"
+ },
+ {
+  "id": "F29",
+  "text": "Marketing, website visits, orders, average order and advertising",
+  "value": "Status: Received. Basis: No basis given"
+ },
+ {
+  "id": "F30",
+  "text": "Sales, Amazon sales",
+  "value": "Status: Received. Basis: Level with the last 12 months"
+ },
+ {
+  "id": "F31",
+  "text": "Sales, wholesale sales",
+  "value": "Status: Received. Basis: Level with the last 12 months"
+ },
+ {
+  "id": "F32",
+  "text": "Sales, TikTok Shop sales",
+  "value": "Status: Received. Basis: Level with the last 12 months"
+ },
+ {
+  "id": "F33",
+  "text": "Operations, product cost",
+  "value": "Status: Received. Basis: Share of sales, last 12 months"
+ },
+ {
+  "id": "F34",
+  "text": "Operations, selling and delivery fees",
+  "value": "Status: Received. Basis: Share of sales, last 12 months"
+ },
+ {
+  "id": "F35",
+  "text": "People team, salaries",
+  "value": "Status: Received. Basis: 42 staff"
+ },
+ {
+  "id": "F36",
+  "text": "IT and office, rent, systems and other",
+  "value": "Status: Late. Basis: Last year’s figure used"
+ },
+ {
+  "id": "F37",
+  "text": "November 2026 results",
+  "value": "Provisional: the month is not closed yet"
+ },
+ {
+  "id": "F38",
+  "text": "Amazon delivery fee on 2 lb tubs",
+  "value": "$3.10 until 2026-08-31, then $3.85"
+ },
+ {
+  "id": "F39",
+  "text": "Extra cost of that fee in 2027 compared with the last 12 months, at the same units",
+  "value": "$42,850"
+ },
+ {
+  "id": "F40",
+  "text": "Northlake Ingredients letter: price of 2 lb whey tubs",
+  "value": "$8.40 until March 31, 2027, then $10.00. Orders placed before that date keep the old price"
+ },
+ {
+  "id": "F41",
+  "text": "Extra cost of that price in April to December 2027, at the same units and with no stock bought early",
+  "value": "$205,968"
+ },
+ {
+  "id": "F42",
+  "text": "Visits",
+  "value": "Sales change by $0 to $12,738,461. Profit changes by $0 to $1,516,430"
+ },
+ {
+  "id": "F43",
+  "text": "Share of visits that become orders",
+  "value": "Sales change by −$738,461 to $12,000,000. Profit changes by −$436,430 to $1,080,000"
+ },
+ {
+  "id": "F44",
+  "text": "Average order",
+  "value": "Sales change by $2,678 to $12,741,139. Profit changes by $1,583 to $1,518,013"
+ },
+ {
+  "id": "F45",
+  "text": "Product cost share",
+  "value": "Sales change by $0 to $12,738,461. Profit changes by $109 to $1,516,539"
+ },
+ {
+  "id": "F46",
+  "text": "Selling and delivery fee share",
+  "value": "Sales change by $0 to $12,738,461. Profit changes by $7,422 to $1,523,852"
+ },
+ {
+  "id": "F47",
+  "text": "Selling and delivery fee share, using the latest three months",
+  "value": "Sales change by $0 to $12,738,461. Profit changes by −$20,083 to $1,496,347"
+ }
+]
