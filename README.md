@@ -29,7 +29,7 @@ This project shows how I'd use AI in a financial analyst role. It takes six ever
 
 Everything is in [`sample-data`](sample-data):
 
-- `company_files`: Harborline's records, with problems planted in them. This is all the AI is given.
+- `company_files`: Harborline's records, with problems planted in them. For each task, code turns these into a list of facts, and the AI sees only those facts.
 - `data`: the correct records.
 - `answers`: the list of planted problems and their answers. The AI isn't given this.
 
